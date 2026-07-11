@@ -18,8 +18,8 @@ I'm a passionate **Frontend Web Developer** from **Pakistan 🇵🇰** who enjoy
 
 ## 🌐 Connect with Me
 
-* LinkedIn: *(www.linkedin.com/in/khansa-tanveer-b58780300)*
-* Portfolio: https://personal-portfolio-one-lemon.vercel.app
+* LinkedIn: *www.linkedin.com/in/khansa-tanveer-b58780300*
+* Portfolio: *https://personal-portfolio-one-lemon.vercel.app*
 
 ## 🛠️ Languages & Tools
 
@@ -29,8 +29,10 @@ I'm a passionate **Frontend Web Developer** from **Pakistan 🇵🇰** who enjoy
 * TypeScript
 * Tailwind CSS
 * Next.js
+* Python
 * Git & GitHub
 * Postman
 * MongoDB
 * PostgreSQL
 * Figma
+* Vercel
