@@ -6,7 +6,7 @@ I'm a passionate **Frontend Web Developer** from **Pakistan 🇵🇰** who enjoy
 
 🌱 **Currently Learning:** Next.js, TypeScript, API Integration, and modern frontend development practices.
 
-👯 **Looking to Collaborate On:** Open-source projects, React/Next.js applications, and innovative frontend development projects.
+👯 **Looking to Collaborate On:** Open-source projects, Next.js applications, and innovative frontend development projects.
 
 💬 **Ask Me About:** HTML, CSS, JavaScript, Tailwind CSS, Next.js, TypeScript, Responsive Web Design, Git, and GitHub.
 
